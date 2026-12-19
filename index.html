@@ -74,9 +74,9 @@ run.addEventListener('click',async()=>{
  terminal.textContent='';progress.hidden=true;
  $('eyebrow').textContent='// PISTA DESBLOQUEADA';
  $('headline').innerHTML='Sim, é<br><em>pra você.</em> 🎁';
- $('description').textContent='Essa é a única pista que você vai receber por enquanto. Escolhi esse presente pensando em você, e quero ver seu sorriso quando abrir. O resto é segredo...';
+ $('description').textContent='Agora se arruma, porque vou passar pra te buscar e vamos sair! O destino? Segredo. O presente? Você vai descobrir pessoalmente. Só vem comigo. ❤️';
  $('visual').classList.add('revealed');$('visualLabel').textContent='PRESENTE ENCONTRADO // CONTEÚDO SECRETO';
- $('note').textContent='Feliz Natal! A surpresa de verdade fica para quando eu te entregar. ♥';
+ $('note').textContent='// MISSÃO DESBLOQUEADA: se arrumar e esperar por mim. ♥';
  run.disabled=false;run.textContent='↻ Rever surpresa';stage=2;
  if(!reduced){for(let i=0;i<45;i++){let el=document.createElement('i');el.className='confetti';el.style.left=Math.random()*100+'vw';el.style.top='-15px';el.style.background=['#a9f9c7','#ff686d','#ffc85c','#e7f4ff'][i%4];el.style.setProperty('--drift',(Math.random()-.5)*180+'px');el.style.animationDelay=Math.random()*.65+'s';document.body.append(el);setTimeout(()=>el.remove(),3500);}}
 });
